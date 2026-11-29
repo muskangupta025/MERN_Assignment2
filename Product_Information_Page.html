@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Information</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 16px;
+        }
+
+        #main-heading {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .product-card {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 25px;
+            background-color: white;
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .product-image,
+        .product-details {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .description {
+            color: #555;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .category {
+            background-color: #e8f0ff;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+
+        .quantity-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        #quantity {
+            width: 70px;
+            padding: 5px;
+        }
+
+        #calc-btn {
+            background-color: blue;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #calc-btn:hover {
+            background-color: darkblue;
+        }
+
+        @media (max-width: 600px) {
+            .product-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .product-image,
+            .product-details {
+                flex: none;
+                width: 100%;
+            }
+
+            ul {
+                padding-left: 0;
+                list-style-position: inside;
+            }
+
+            .quantity-row {
+                justify-content: center;
+            }
+
+            #calc-btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="main-heading">Product Information</h1>
+    </header>
+
+    <main>
+        <article class="product-card">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=1170&auto=format&fit=crop"
+                     alt="Wireless Bluetooth headphones">
+            </div>
+
+            <div class="product-details">
+                <h2>Wireless Bluetooth Headphones</h2>
+
+                <p class="description">
+                    High-quality wireless headphones with crystal-clear sound,
+                    noise cancellation, and long battery life.
+                </p>
+
+                <p class="price">Price: ₹2,999</p>
+
+                <h3>Product Features</h3>
+                <ul>
+                    <li>Bluetooth 5.0 Connectivity</li>
+                    <li>20 Hours Battery Backup</li>
+                    <li>Noise Cancellation</li>
+                </ul>
+
+                <section class="category">
+                    <h3>Category</h3>
+                    <p>Electronics - Audio Devices</p>
+                </section>
+
+                <div class="quantity-row">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1">
+                </div>
+
+                <button type="button" id="calc-btn">Calculate Price</button>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
